@@ -1,0 +1,128 @@
+{
+ "ERA | Traditional | Ridge regression": {
+  "ridge__alpha": 50
+ },
+ "ERA | Traditional | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 30,
+  "n_estimators": 200
+ },
+ "ERA | Traditional | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ },
+ "ERA | Statcast | Ridge regression": {
+  "ridge__alpha": 200
+ },
+ "ERA | Statcast | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 30,
+  "n_estimators": 200
+ },
+ "ERA | Statcast | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ },
+ "ERA | Both | Ridge regression": {
+  "ridge__alpha": 200
+ },
+ "ERA | Both | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 30,
+  "n_estimators": 200
+ },
+ "ERA | Both | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ },
+ "FIP | Traditional | Ridge regression": {
+  "ridge__alpha": 50
+ },
+ "FIP | Traditional | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 30,
+  "n_estimators": 200
+ },
+ "FIP | Traditional | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ },
+ "FIP | Statcast | Ridge regression": {
+  "ridge__alpha": 50
+ },
+ "FIP | Statcast | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 30,
+  "n_estimators": 200
+ },
+ "FIP | Statcast | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ },
+ "FIP | Both | Ridge regression": {
+  "ridge__alpha": 50
+ },
+ "FIP | Both | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 30,
+  "n_estimators": 200
+ },
+ "FIP | Both | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ },
+ "K% | Traditional | Ridge regression": {
+  "ridge__alpha": 50
+ },
+ "K% | Traditional | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 30,
+  "n_estimators": 200
+ },
+ "K% | Traditional | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ },
+ "K% | Statcast | Ridge regression": {
+  "ridge__alpha": 10
+ },
+ "K% | Statcast | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 10,
+  "n_estimators": 200
+ },
+ "K% | Statcast | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ },
+ "K% | Both | Ridge regression": {
+  "ridge__alpha": 10
+ },
+ "K% | Both | Random forest": {
+  "max_depth": 6,
+  "min_samples_leaf": 10,
+  "n_estimators": 200
+ },
+ "K% | Both | Gradient boosting": {
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "n_estimators": 200,
+  "subsample": 0.8
+ }
+}

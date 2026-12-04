@@ -1,0 +1,52 @@
+{
+ "n_raw": 8543,
+ "n_sample": 5425,
+ "n_pitchers": 1657,
+ "years": [
+  2015,
+  2025
+ ],
+ "min_bf": 100,
+ "min_bf_pair": 150,
+ "dropped_low_bf": 3118,
+ "n_pairs": 2377,
+ "drivers_fit": {
+  "SP": {
+   "r2": 0.49679778766333804,
+   "n": 2095
+  },
+  "RP": {
+   "r2": 0.41561283697436724,
+   "n": 2390
+  }
+ },
+ "velo_test": {
+  "d_era": {
+   "gain_mean": -0.5794765373185398,
+   "rest_mean": 0.28732776396194987,
+   "t": -8.764527351016982,
+   "p": 6.903417294291087e-17
+  },
+  "d_fip": {
+   "gain_mean": -0.4266382715672195,
+   "rest_mean": 0.2259244009323759,
+   "t": -9.394309105787789,
+   "p": 6.209001089077876e-19
+  },
+  "d_k": {
+   "gain_mean": 2.651256234508473,
+   "rest_mean": -0.6437942779195689,
+   "t": 11.098329674153197,
+   "p": 7.632695771385532e-25
+  },
+  "n_gain": 293,
+  "n_rest": 2084
+ },
+ "n_train": 1490,
+ "n_test": 887,
+ "train_years": "2015-2021 -> next season",
+ "test_years": "2022-2024 -> next season",
+ "best_model_era": "Ridge regression",
+ "best_model_fip": "Random forest",
+ "best_model_k_pct": "Ridge regression"
+}
